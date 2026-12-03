@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T05:17:17Z",
- "data_through": "2026-12-01",
+ "updated": "2026-12-03T06:01:27Z",
+ "data_through": "2026-12-02",
  "players": [
   {
    "name": "Finn",
    "wordle": {
-    "current": 2,
+    "current": 3,
     "longest": 25
    },
    "connections": {
@@ -16,18 +16,18 @@
   {
    "name": "Peter",
    "wordle": {
-    "current": 11,
+    "current": 12,
     "longest": 106
    },
    "connections": {
-    "current": 3,
+    "current": 4,
     "longest": 62
    }
   },
   {
    "name": "Stella",
    "wordle": {
-    "current": 1,
+    "current": 2,
     "longest": 91
    },
    "connections": {
