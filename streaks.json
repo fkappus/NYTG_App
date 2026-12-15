@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T08:50:53Z",
- "data_through": "2026-12-13",
+ "updated": "2026-12-15T07:14:12Z",
+ "data_through": "2026-12-14",
  "players": [
   {
    "name": "Finn",
@@ -9,7 +9,7 @@
     "longest": 25
    },
    "connections": {
-    "current": 1,
+    "current": 2,
     "longest": 30
    }
   },
@@ -20,14 +20,14 @@
     "longest": 106
    },
    "connections": {
-    "current": 0,
+    "current": 1,
     "longest": 62
    }
   },
   {
    "name": "Stella",
    "wordle": {
-    "current": 1,
+    "current": 2,
     "longest": 91
    },
    "connections": {
