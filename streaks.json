@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:32:02Z",
+ "updated": "2026-12-23T23:55:33Z",
  "data_through": "2026-12-23",
  "players": [
   {
@@ -9,7 +9,7 @@
     "longest": 25
    },
    "connections": {
-    "current": 0,
+    "current": 1,
     "longest": 30
    }
   },
