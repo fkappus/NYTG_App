@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T10:53:50Z",
- "data_through": "2026-12-26",
+ "updated": "2026-12-27T17:41:21Z",
+ "data_through": "2026-12-27",
  "players": [
   {
    "name": "Finn",
@@ -9,7 +9,7 @@
     "longest": 25
    },
    "connections": {
-    "current": 2,
+    "current": 3,
     "longest": 30
    }
   },
